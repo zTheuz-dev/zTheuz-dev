@@ -45,6 +45,35 @@ Sou apaixonado por tecnologia e estou em constante evolução na área de desenv
     title="Python"
     src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
 />
+
+<img 
+    align="left" 
+    alt="JavaScript" 
+    title="JavaScript"
+    src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
+/>
+
+<img 
+    align="left" 
+    alt="React" 
+    title="React"
+    src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
+/>
+
+<img 
+    align="left" 
+    alt="Next.js" 
+    title="Next.js"
+    src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"
+/>
+
+<img 
+    align="left" 
+    alt="Node.js" 
+    title="Node.js"
+    src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
+/>
+
 <img 
     align="left" 
     alt="SQL" 
@@ -59,12 +88,5 @@ Sou apaixonado por tecnologia e estou em constante evolução na área de desenv
     src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"
 />
 
-<img 
-    align="left" 
-    alt="Power BI" 
-    title="Power BI"
-    src="https://img.shields.io/badge/Power%20BI-F2C811?style=for-the-badge&logo=powerbi&logoColor=black"
-/>
-
-
 <br/>
+
