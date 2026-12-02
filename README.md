@@ -1,6 +1,6 @@
 # 👋 Oi, eu sou o Matheus Aguiar
 
-**Estudante de Engenharia de Software** (Univille) e estagiário de **Implementation Success** na Multipedidos.
+**Estudante de Engenharia de Software** (Univille) e estagiário na **Multipedidos**.
 Gosto de transformar tarefas repetitivas em **automações**, usando **APIs** e **IA**.
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus--aguiar/)
@@ -23,8 +23,11 @@ Os outros repositórios são exercícios da faculdade e de cursos, e cada um tem
 
 ## 💼 Experiência
 
-- **Multipedidos**: Estagiário de Implementation Success (desde setembro de 2026)
-- **Alphacard Sistemas de Identificação**: Assistente de suporte técnico (julho de 2025 a setembro de 2026). Instalação e configuração de SQL Server, diagnóstico de falhas entre software e dispositivos e manutenção de sistemas em produção
+**Multipedidos**: Estagiário (desde setembro de 2026)
+Implantação de novos clientes: cadastro, revisão e atualização de cardápios na plataforma, validação de informações com os clientes, manutenção dos dados no CRM e em planilhas, apoio a treinamentos, e testes de novas funcionalidades com o time de Produto.
+
+**Alphacard Sistemas de Identificação**: Assistente de suporte técnico (julho de 2025 a setembro de 2026)
+Instalação e configuração de SQL Server, diagnóstico de falhas entre software e dispositivos e manutenção de sistemas em produção.
 
 ## 🎓 Formação
 
@@ -41,6 +44,17 @@ Os outros repositórios são exercícios da faculdade e de cursos, e cada um tem
 
 ---
 
+## 🧠 O que eu sei
+
+- **Programação:** Python, JavaScript e TypeScript
+- **Back-end e APIs:** Node.js com Express, Fastify e o módulo `http`; criação de rotas REST (GET, POST, PATCH, DELETE) em camadas (controller, service, repository)
+- **Front-end:** HTML, CSS e Angular (componentes e rotas), com layout responsivo
+- **Dados:** SQL Server (instalação e configuração), leitura e junção de dados com Pandas, arquivos CSV e JSON
+- **IA:** uso de modelos de linguagem locais (Ollama) em um agente, com prompts e regras de resposta
+- **Automação:** transformar processos repetitivos em fluxos automáticos e integrar sistemas por API
+- **Ferramentas:** Git e GitHub (branches, pull requests, GitHub Actions)
+- **No dia a dia:** organização, comunicação com clientes e atenção a detalhes
+
 ## 🛠️ Tecnologias
 
 ![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
@@ -53,4 +67,4 @@ Os outros repositórios são exercícios da faculdade e de cursos, e cada um tem
 
 ---
 
-📍 Joinville, SC · Procuro estágio ou vaga júnior em desenvolvimento, automação e IA.
+📍 Joinville, SC
