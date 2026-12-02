@@ -1,92 +1,56 @@
-# 👨‍💻 Matheus Aguiar
+# 👋 Oi, eu sou o Matheus Aguiar
 
-`Software Engineering Student`
+**Estudante de Engenharia de Software** (Univille) e estagiário de **Implementation Success** na Multipedidos.
+Gosto de transformar tarefas repetitivas em **automações**, usando **APIs** e **IA**.
 
----
-
-Me chamo **Matheus Fernando Galvão Aguiar**, tenho 19 anos e sou natural do Paraná.
-Concluí o Ensino Médio Integrado ao Técnico em Mecânica pelo **Instituto Federal de Santa Catarina (IFSC)** e também possuo formação Técnica em Administração pelo **Serviço Nacional de Aprendizagem Comercial (SENAC)**.
-
-Atualmente, curso **Engenharia de Software na Universidade da Região de Joinville (Univille)**.
-
-Atuo com suporte remoto em sistemas de controle de ponto e gestão de acesso, trabalhando com instalação e configuração de bancos de dados SQL Server, diagnóstico de falhas de comunicação entre software e dispositivos, além de implantação, manutenção e atualização de sistemas.
-
-Sou apaixonado por tecnologia e estou em constante evolução na área de desenvolvimento de software.
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/matheus--aguiar/)
 
 ---
 
-## 🧠 Competências
+## 🚀 Projetos em destaque
 
-* Raciocínio lógico
-* Resolução de problemas
-* Suporte técnico especializado
-* SQL Server
-* Implantação e manutenção de sistemas
-* Análise de falhas e identificação de causa-raiz
+| Projeto | O que é | Tecnologias |
+| ------- | ------- | ----------- |
+| [Cobrafacil-ia](https://github.com/zTheuz-dev/Cobrafacil-ia) | Agente de IA para controle de inadimplência. Calcula multa e juros em Python e explica o resultado com um modelo local | Python, Pandas, Streamlit, Ollama |
+| [Old-Wheels-Angular](https://github.com/zTheuz-dev/Old-Wheels-Angular) | Site de um encontro de carros antigos, com rotas e layout responsivo (projeto em grupo) | Angular, TypeScript, CSS |
+| [Projeto-champions-league](https://github.com/zTheuz-dev/Projeto-champions-league) | API REST de jogadores, organizada em camadas | Node.js, TypeScript, Express |
+| [Gerenciador-de-Podcasts](https://github.com/zTheuz-dev/Gerenciador-de-Podcasts---API-NodeJS-Com-Typescript-e-HTTP-Module) | API de podcasts em vídeo, usando só o módulo `http` do Node | Node.js, TypeScript |
+| [Simulador-Banco](https://github.com/zTheuz-dev/Simulador-Banco) | Sistema bancário no terminal | Python |
 
-
-<p align="left">
-    </a>
-  <a href="https://www.linkedin.com/in/matheus--aguiar/" target="_blank">
-    <img 
-      src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" 
-      alt="LinkedIn"
-    />
-  </a>
-</p>
+Os outros repositórios são exercícios da faculdade e de cursos, e cada um tem o README dizendo a origem.
 
 ---
 
-### 🤖 Linguagens e Tecnologias
+## 💼 Experiência
 
-<img 
-    align="left" 
-    alt="Python" 
-    title="Python"
-    src="https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white"
-/>
+- **Multipedidos**: Estagiário de Implementation Success (desde setembro de 2026)
+- **Alphacard Sistemas de Identificação**: Assistente de suporte técnico (julho de 2025 a setembro de 2026). Instalação e configuração de SQL Server, diagnóstico de falhas entre software e dispositivos e manutenção de sistemas em produção
 
-<img 
-    align="left" 
-    alt="JavaScript" 
-    title="JavaScript"
-    src="https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black"
-/>
+## 🎓 Formação
 
-<img 
-    align="left" 
-    alt="React" 
-    title="React"
-    src="https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react&logoColor=61DAFB"
-/>
+- Bacharelado em Engenharia de Software, Univille (2026 a 2030)
+- Técnico em Mecânica, IFSC
+- Técnico em Administração, Senac SC
 
-<img 
-    align="left" 
-    alt="Next.js" 
-    title="Next.js"
-    src="https://img.shields.io/badge/Next.js-000000?style=for-the-badge&logo=next.js&logoColor=white"
-/>
+## 📜 Certificações e eventos
 
-<img 
-    align="left" 
-    alt="Node.js" 
-    title="Node.js"
-    src="https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white"
-/>
+- Bradesco: GenAI & Dados
+- Jornada Para o Futuro: Node.js
+- SQL Saturday Joinville 2026
+- Meetup Codecon (Joinville)
 
-<img 
-    align="left" 
-    alt="SQL" 
-    title="SQL"
-    src="https://img.shields.io/badge/SQL-336791?style=for-the-badge&logo=postgresql&logoColor=white"
-/>
+---
 
-<img 
-    align="left" 
-    alt="Excel" 
-    title="Excel"
-    src="https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white"
-/>
+## 🛠️ Tecnologias
 
-<br/>
+![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=for-the-badge&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
+![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
+![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
+![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 
+---
+
+📍 Joinville, SC · Procuro estágio ou vaga júnior em desenvolvimento, automação e IA.
