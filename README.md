@@ -1,8 +1,6 @@
 <div align="center">
 
-# ⛩️ Matheus Aguiar
-
-### 「 自動化 」 Automação · APIs · IA
+<img src="assets/banner.svg" alt="Matheus Aguiar: automação, APIs e IA" width="100%">
 
 *Estudante de Engenharia de Software que transforma tarefas repetitivas em scripts que trabalham sozinhos.*
 
@@ -38,7 +36,8 @@ Um robô roda em segundo plano, separado do painel, e continua trabalhando mesmo
 
 ---
 
-## 🗡️ Outras missões
+<details open>
+<summary><h2 style="display:inline">🗡️ Outras missões</h2></summary>
 
 | Missão | O que é | Armas |
 | ------ | ------- | ----- |
@@ -49,6 +48,8 @@ Um robô roda em segundo plano, separado do painel, e continua trabalhando mesmo
 | [Simulador-Banco](https://github.com/zTheuz-dev/Simulador-Banco) | Sistema bancário no terminal | Python |
 
 Os demais repositórios são **treinos**: exercícios da faculdade e de cursos, com a origem indicada em cada README.
+
+</details>
 
 ---
 
@@ -71,6 +72,10 @@ Os demais repositórios são **treinos**: exercícios da faculdade e de cursos, 
 ![Angular](https://img.shields.io/badge/Angular-DD0031?style=for-the-badge&logo=angular&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
+
+<p align="center">
+  <img src="assets/linguagens.svg" alt="Linguagens mais usadas nos meus repositórios" width="62%">
+</p>
 
 ---
 
